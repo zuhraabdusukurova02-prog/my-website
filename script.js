@@ -1,0 +1,2 @@
+const all=document.querySelectorAll('.tabs button');
+all.forEach(b=>b.onclick=()=>{all.forEach(x=>x.setAttribute('aria-pressed',x===b));const[a,c]=b.dataset.c.split(',');document.documentElement.style.setProperty('--a',a);document.documentElement.style.setProperty('--b',c)});
